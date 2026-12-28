@@ -1,16 +1,58 @@
-# React + Vite
+# BANGJO AR — Penglipuran Spatial Tourism & WebAR Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An integrated WebAR and 3D spatial tourism platform for **Desa Wisata Penglipuran, Bali**, uniting interactive cultural simulations, local culinary mapping, and digital MSME storefronts without visual clutter.
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **3D Spatial & WebAR Experience:** Interactive 3D canvas (`Three.js`) and AR camera modal for exploring Balinese *Angkul-Angkul* architecture and cultural landmarks.
+- **Festival & Ritual Simulation:** Virtual cultural festival showcase paired with synthesized spatial gamelan audio (`audioSynth`).
+- **Smart MSME Storefront & QRIS:** Zero-visual-pollution digital storefronts for local artisans with integrated QRIS payment flow.
+- **Culinary Map & Digital Passport:** Interactive culinary discovery map and visitor digital passport system.
+- **AI Makeover Preview & Multilingual UI:** Interactive visual preview module with built-in translation support.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, Vite 8, Tailwind CSS 3
+- **3D & Spatial:** Three.js
+- **UI & Utilities:** Lucide React, `clsx`, `tailwind-merge`, `canvas-confetti`
+- **Code Quality:** Oxlint
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── components/
+│   ├── AIMakeoverSection.jsx
+│   ├── ARCameraModal.jsx
+│   ├── CulinaryMapSection.jsx
+│   ├── DigitalPassportSection.jsx
+│   ├── FestivalSimulationSection.jsx
+│   ├── QRISModal.jsx
+│   ├── SmartStorefrontSection.jsx
+│   └── ThreeCanvas.jsx
+├── data/
+│   └── mockData.js
+└── utils/
+    ├── audioSynth.js
+    └── translations.js
+```
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Run linter
+npm run lint
+
+# Build for production
+npm run build
+```
+
+## Author
+
+**Muhammad Ananda Hariadi** — [GitHub](https://github.com/AnandaHariadi) · [LinkedIn](https://www.linkedin.com/in/anandahariadi/)
